@@ -1,1 +1,42 @@
-@import "tailwindcss";
+:root {
+  color-scheme: light dark;
+}
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  padding: 1.5rem;
+  background-color: #fff;
+  color: #000;
+  font-family: monospace;
+  font-size: 1rem;
+}
+
+main {
+  max-width: 64ch;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #000;
+    color: #fff;
+  }
+}
+
+@media (min-width: 640px) {
+  footer {
+    flex-direction: row;
+  }
+}
