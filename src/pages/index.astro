@@ -52,8 +52,6 @@ const schema = {
     <meta name="description" content={description} />
     <link rel="canonical" href="https://rxvn.cc/" />
     <meta name="color-scheme" content="light dark" />
-
-    <!-- Open Graph -->
     <meta property="og:type" content="profile" />
     <meta property="og:site_name" content="rxvn" />
     <meta property="og:title" content="Reshad Ahammed Ayon (rxvn)" />
@@ -69,32 +67,24 @@ const schema = {
     <meta property="profile:first_name" content="Reshad" />
     <meta property="profile:last_name" content="Ahammed Ayon" />
     <meta property="profile:username" content="rxvncc" />
-
-    <!-- Twitter / X (falls back to the Open Graph tags above) -->
     <meta name="twitter:card" content="summary_large_image" />
-
-    <!-- Icons -->
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-
-    <!-- Structured data -->
     <script
       is:inline
       type="application/ld+json"
       set:html={JSON.stringify(schema)}
     />
   </head>
-  <body class="p-6 font-mono bg-white text-black dark:bg-black dark:text-white">
-    <header class="max-w-prose">
+  <body class="bg-white p-6 font-mono text-black dark:bg-black dark:text-white">
+    <main class="max-w-prose space-y-4">
       <p>
         My name is Reshad Ahammed Ayon, but I prefer to go by Ahmad. The name
         comes from the "Ahammed" in my full name, which appears in both my
         middle and last names. I use the spelling "Ahmad" because it more
         closely reflects the original Arabic.
       </p>
-    </header>
-    <main class="max-w-prose mt-4 space-y-4">
       <p>I'm a web developer based in Dhaka, Bangladesh.</p>
       <p>
         I enjoy learning, exploring ideas, and understanding how things work.
@@ -123,7 +113,7 @@ const schema = {
         preferred way to communicate.
       </p>
     </main>
-    <footer class="mt-4 gap-4 flex flex-col sm:flex-row">
+    <footer class="mt-4 flex flex-col gap-4 sm:flex-row">
       <a href="mailto:contact@rxvn.cc" class="underline">
         contact@rxvn.cc
       </a>
