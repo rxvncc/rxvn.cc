@@ -1,6 +1,4 @@
 ---
-import "../styles/global.css";
-
 const description =
   "Reshad Ahammed Ayon is a web developer based in Dhaka, Bangladesh. Learn more about him, his interests, the story behind his domain name, and how to get in touch.";
 
@@ -119,3 +117,34 @@ const schema = {
     </footer>
   </body>
 </html>
+
+<style is:global>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+  }
+  body {
+    padding: 1.5rem;
+    background-color: Canvas;
+    color: CanvasText;
+    font-family: monospace;
+    font-size: 1rem;
+  }
+  main {
+    display: flex;
+    max-width: 64ch;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  footer {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  @media (min-width: 640px) {
+    footer {
+      flex-direction: row;
+    }
+  }
+</style>
