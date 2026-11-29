@@ -1,6 +1,6 @@
 ---
 const description =
-  "Reshad Ahammed Ayon is a web developer based in Dhaka, Bangladesh. Learn more about him, his interests, the story behind his domain name, and how to get in touch.";
+  "Reshad Ahammed Ayon is a web developer based in Dhaka, Bangladesh. Discover his interests, background, the story behind rxvn.cc, and how to get in touch.";
 
 const schema = {
   "@context": "https://schema.org",
@@ -9,30 +9,22 @@ const schema = {
       "@type": "WebSite",
       "@id": "https://rxvn.cc/#website",
       url: "https://rxvn.cc/",
-      name: "rxvn",
-      alternateName: "Reshad Ahammed Ayon",
+      name: "rxvn.cc",
     },
     {
       "@type": "ProfilePage",
-      url: "https://rxvn.cc/",
+      "@id": "https://rxvn.cc/",
       mainEntity: {
         "@type": "Person",
         "@id": "https://rxvn.cc/#person",
         name: "Reshad Ahammed Ayon",
-        alternateName: ["Ahmad", "rxvn", "rxvncc"],
-        url: "https://rxvn.cc/",
-        description: "Web developer from Dhaka, Bangladesh.",
+        alternateName: ["Ahmad", "rxvn"],
         jobTitle: "Web Developer",
-        address: {
-          "@type": "PostalAddress",
-          addressLocality: "Dhaka",
-          addressCountry: "BD",
-        },
+        description: "Web developer based in Dhaka, Bangladesh.",
         knowsAbout: [
-          "Free and Open Source Software",
-          "Full-Stack Development",
-          "Software Development",
-          "Web Development",
+          "Open-Source Software",
+          "Frontend Development",
+          "Backend Development",
         ],
         sameAs: ["https://github.com/rxvncc"],
       },
@@ -51,8 +43,8 @@ const schema = {
     <link rel="canonical" href="https://rxvn.cc/" />
     <meta name="color-scheme" content="light dark" />
     <meta property="og:type" content="profile" />
-    <meta property="og:site_name" content="rxvn" />
-    <meta property="og:title" content="Reshad Ahammed Ayon (rxvn)" />
+    <meta property="og:site_name" content="rxvn.cc" />
+    <meta property="og:title" content="Reshad Ahammed Ayon" />
     <meta property="og:description" content={description} />
     <meta property="og:url" content="https://rxvn.cc/" />
     <meta property="og:image" content="https://rxvn.cc/og.png" />
@@ -83,7 +75,12 @@ const schema = {
         middle and last names. I use the spelling "Ahmad" because it more
         closely reflects the word's Arabic origin.
       </p>
-      <p>I'm a web developer based in Dhaka, Bangladesh.</p>
+      <p>
+        I'm a web developer based in Dhaka, Bangladesh. I enjoy working across
+        the frontend and backend, choosing tools and frameworks that best suit
+        the task. I'm also interested in open-source software, native
+        applications, and systems programming.
+      </p>
       <p>
         I enjoy learning, exploring ideas, and understanding how things work.
         I'm thoughtful about how I spend my time.
