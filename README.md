@@ -4,4 +4,6 @@ Personal portfolio website built with [Astro](https://astro.build/) and hosted o
 
 ## License
 
-All rights reserved. The source code is for viewing purposes only.
+The source code is released into the public domain under [The Unlicense](https://unlicense.org/). See [LICENSE.txt](LICENSE.txt) for details.
+
+Personal information, biographical content, branding, and original visual assets are excluded.
